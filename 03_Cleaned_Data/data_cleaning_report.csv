@@ -1,0 +1,4 @@
+Dataset,Rows_Before,Rows_After,Missing_Before,Missing_After,Duplicates_Before,Duplicates_After,Rows_Removed,Missing_Reduced,Duplicates_Removed
+Customers,500,500,5,0,0,0,0,5,0
+Orders,3000,3000,13,0,0,0,0,13,0
+Products,30,30,0,0,0,0,0,0,0

@@ -1,0 +1,8 @@
+Metric,Value
+Total Orders,3000
+Delivered Orders,2357
+Cancelled Orders,212
+Delivered Rate,78.57
+Cancellation Rate,7.07
+Most Common Status,Delivered
+Least Common Status,Returned

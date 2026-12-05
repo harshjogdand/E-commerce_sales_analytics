@@ -1,0 +1,2 @@
+create database project_sql_queries;
+use project_sql_queries;

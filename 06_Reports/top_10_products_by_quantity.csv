@@ -1,0 +1,11 @@
+product_id,product_name,category,total_quantity_sold,total_revenue,total_orders,average_selling_price
+P0011,Mixer Grinder,Home & Kitchen,185,553407.25,106,2991.3905405405403
+P0026,SQL Fundamentals,Books,183,98954.8,106,540.7366120218579
+P0004,Power Bank,Electronics,180,160839.0,113,893.55
+P0003,Wireless Keyboard,Electronics,179,209723.55,109,1171.6399441340782
+P0023,Football,Sports,179,144918.8,113,809.6022346368715
+P0030,Atomic Habits,Books,177,94342.5,111,533.0084745762712
+P0009,Sneakers,Fashion,174,386845.2,107,2223.248275862069
+P0006,Earbuds,Electronics,173,279024.9,102,1612.8606936416186
+P0020,Yoga Mat,Sports,167,104989.8,101,628.6814371257485
+P0016,Face Wash,Beauty,166,44745.35,98,269.5503012048193

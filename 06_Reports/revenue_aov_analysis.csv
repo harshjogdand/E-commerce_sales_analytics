@@ -1,0 +1,21 @@
+Metric,Value
+Total Revenue,6128294.87825869
+Total Orders,3000
+Average Order Value,2042.7649594195634
+Median Order Value,1348.5
+Highest Order Value,19996.0
+Lowest Order Value,224.25
+Average Revenue Per Customer,"    customer_id  total_revenue
+0         C0001       23560.15
+1         C0002       21886.30
+2         C0003       34444.30
+3         C0004       22134.95
+4         C0005       32512.80
+..          ...            ...
+492       C0496       11074.70
+493       C0497        8231.95
+494       C0498        6302.15
+495       C0499       37280.50
+496       C0500       16513.15
+
+[497 rows x 2 columns]"

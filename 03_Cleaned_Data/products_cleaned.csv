@@ -1,0 +1,31 @@
+product_id,product_name,category,sub_category,price
+P0001,Wireless Mouse,Electronics,Accessories,799
+P0002,Bluetooth Speaker,Electronics,Audio,1499
+P0003,Wireless Keyboard,Electronics,Accessories,1299
+P0004,Power Bank,Electronics,Accessories,999
+P0005,Smart Watch,Electronics,Wearables,2999
+P0006,Earbuds,Electronics,Audio,1799
+P0007,T-Shirt,Fashion,Clothing,599
+P0008,Jeans,Fashion,Clothing,1399
+P0009,Sneakers,Fashion,Footwear,2499
+P0010,Backpack,Fashion,Bags,1299
+P0011,Mixer Grinder,Home & Kitchen,Appliances,3299
+P0012,Coffee Maker,Home & Kitchen,Appliances,2499
+P0013,Water Bottle,Home & Kitchen,Kitchen,499
+P0014,Bedsheet,Home & Kitchen,Furnishing,899
+P0015,Air Fryer,Home & Kitchen,Appliances,4999
+P0016,Face Wash,Beauty,Skin Care,299
+P0017,Sunscreen,Beauty,Skin Care,599
+P0018,Perfume,Beauty,Fragrance,1299
+P0019,Hair Dryer,Beauty,Hair Care,1599
+P0020,Yoga Mat,Sports,Fitness,699
+P0021,Dumbbells,Sports,Fitness,1299
+P0022,Cricket Bat,Sports,Outdoor,2499
+P0023,Football,Sports,Outdoor,899
+P0024,Badminton Racket,Sports,Outdoor,1599
+P0025,Python Programming,Books,Education,699
+P0026,SQL Fundamentals,Books,Education,599
+P0027,Data Analytics,Books,Education,799
+P0028,Power BI Guide,Books,Education,749
+P0029,Excel Mastery,Books,Education,649
+P0030,Atomic Habits,Books,Self Help,599
